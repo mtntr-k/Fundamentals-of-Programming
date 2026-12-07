@@ -1,0 +1,205 @@
+{
+    "status": 200,
+    "data": [
+        {
+            "top": 1,
+            "name": "The Shawshank Redemption",
+            "genre": "1994 - Drama, Prison",
+            "img": [ 
+                "https://upload.wikimedia.org/wikipedia/uk/8/87/%D0%92%D1%82%D0%B5%D1%87%D0%B0_%D0%B7_%D0%A8%D0%BE%D1%83%D1%88%D0%B5%D0%BD%D0%BA%D0%B0.jpg?utm_source=uk.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled" 
+            ],
+            "rating": 9.3
+        },
+    
+        { 
+            "top": 2,
+            "name": "The Godfather",
+            "genre": "1974 - Drama, Mafia",
+            "img": [ 
+                "https://upload.wikimedia.org/wikipedia/en/1/1c/Godfather_ver1.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" 
+            ],
+            "rating": 9.3
+        },
+    
+        {
+            "top": 3,
+            "name": "The Dark Knight",
+            "genre": "2008 - Superhero, Action", 
+            "img": [ 
+                "https://upload.wikimedia.org/wikipedia/en/1/1c/The_Dark_Knight_%282008_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" 
+            ],
+            "rating": 9.2
+        },
+
+        {   
+            "top": 4,
+            "name": "The Godfather Part II",
+            "genre": "1974 - Drama, Mafia",
+            "img": [ 
+                "https://upload.wikimedia.org/wikipedia/en/0/03/Godfather_part_ii.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" 
+            ],
+            "rating": 9.0
+        },
+
+        {   
+            "top": 5,
+            "name": "The Lord of the Rings: The Return of the King",
+            "genre": "2003 - Fantasy, Adventure",
+            "img": [ 
+                "https://upload.wikimedia.org/wikipedia/en/4/48/Lord_Rings_Return_King.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" 
+            ],
+            "rating": 9.0
+        },
+
+        {
+            "top": 6,
+            "name": "12 Angry Men",
+            "genre": "1957 - Drama, Detective",
+            "img": [ 
+                "https://upload.wikimedia.org/wikipedia/uk/9/91/12_angry_men.jpg?utm_source=uk.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled" 
+            ],
+            "rating": 9.0
+        },
+    
+        {
+            "top": 7,
+            "name": "Schindler's List",
+            "genre": "1993 - Documentary, Drama",
+            "img": [ 
+                "https://upload.wikimedia.org/wikipedia/ru/3/38/Schindler%27s_List_movie.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled" 
+            ],
+            "rating": 9.0
+        },
+
+        {
+            "top": 8,
+            "name": "The Lord of the Rings: The Fellowship of the Ring",
+            "genre": "2001 - Fantasy, Adventure",
+            "img": [
+                "https://upload.wikimedia.org/wikipedia/uk/0/0c/The_Fellowship_Of_The_Ring.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled"
+            ],
+            "rating": 8.9
+        },
+
+        {
+            "top": 9,
+            "name": "Pulp Fiction",
+            "genre": "1994 - Crime, Drama",
+            "img": [
+                "https://upload.wikimedia.org/wikipedia/uk/8/82/Pulp_Fiction_cover.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled"
+            ],
+            "rating": 8.8
+        },
+
+        {
+            "top": 10,
+            "name": "The Lord of the Rings: The Two Towers",
+            "genre": "2002 - Fantasy, Adventure",
+            "img": [
+                "https://upload.wikimedia.org/wikipedia/en/a/a1/Lord_Rings_Two_Towers.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled"
+            ],
+            "rating": 8.8
+        },
+
+        {
+            "top": 11,
+            "name": "Il buono, il brutto, il cattivo",
+            "genre": "1966 - Western, Adventure",
+            "img": [
+                "https://upload.wikimedia.org/wikipedia/en/4/45/Good_the_bad_and_the_ugly_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+            ],
+            "rating": 8.8
+        },
+
+        {
+            "top": 12,
+            "name": "Forrest Gump",
+            "genre": "1994 - Drama, Romance",
+            "img": [
+                "https://upload.wikimedia.org/wikipedia/uk/d/df/Forrest_Gump.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled"
+            ],
+            "rating": 8.8
+        },
+
+        {
+            "top": 13,
+            "name": "Inception",
+            "genre": "2010 - Sci-Fi, Action",
+            "img": [
+                "https://upload.wikimedia.org/wikipedia/en/2/2e/Inception_%282010%29_theatrical_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled"
+            ],
+            "rating": 8.8
+        },
+
+        {
+            "top": 14,
+            "name": "Fight Club",
+            "genre": "1999 - Drama, Thriller",
+            "img": [
+                "https://upload.wikimedia.org/wikipedia/en/f/fc/Fight_Club_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled"
+            ],
+            "rating": 8.8
+        },
+
+        {
+            "top": 15,
+            "name": "Star Wars: Episode V - The Empire Strikes Back",
+            "genre": "1980 - Sci-Fi, Fantasy",
+            "img": [
+                "https://upload.wikimedia.org/wikipedia/en/3/3f/The_Empire_Strikes_Back_%281980_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled"
+            ],
+            "rating": 8.7
+        },
+
+        {
+            "top": 16,
+            "name": "The Matrix",
+            "genre": "1999 - Sci-Fi, Action",
+            "img": [
+                "https://upload.wikimedia.org/wikipedia/en/d/db/The_Matrix.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled"
+            ],
+            "rating": 8.7
+        },
+        
+        {
+            "top": 17,
+            "name": "Interstellar",
+            "genre": "2014 - Sci-Fi, Drama",
+            "img": [
+                "https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled"
+            ],
+            "rating": 8.7
+        },
+
+        {
+            "top": 18,
+            "name": "Goodfellas",
+            "genre": "1990 - Crime, Drama",
+            "img": [
+                "https://upload.wikimedia.org/wikipedia/uk/4/44/GoodfellasUK.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled"
+            ],
+            "rating": 8.7
+        },
+
+        {
+            "top": 19,
+            "name": "One Flew Over the Cuckoo's Nest",
+            "genre": "1975 - Drama",
+            "img": [
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzArQKZCPwop-wjSiTc-VWpLKhB2_TIUSTZ8j61Dr0vEv1k5auJVxWfo8a&s=10"
+            ],
+            "rating": 8.6
+        },
+        
+        {
+            "top": 20,
+            "name": "Se7en",
+            "genre": "1995 - Mystery, Thriller",
+            "img": [
+                "https://upload.wikimedia.org/wikipedia/uk/8/83/Se7en_%28poster%29.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled"
+            ],
+            "rating": 8.6
+        }
+    ]
+}
+        
