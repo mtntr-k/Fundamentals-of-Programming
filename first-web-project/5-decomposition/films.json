@@ -11,32 +11,32 @@
             "rating": 9.3
         },
     
-        { 
+        {
             "top": 2,
             "name": "The Godfather",
-            "genre": "1974 - Drama, Mafia",
-            "img": [ 
-                "https://upload.wikimedia.org/wikipedia/en/1/1c/Godfather_ver1.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" 
-            ],
-            "rating": 9.3
-        },
-    
-        {
-            "top": 3,
-            "name": "The Dark Knight",
-            "genre": "2008 - Superhero, Action", 
-            "img": [ 
-                "https://upload.wikimedia.org/wikipedia/en/1/1c/The_Dark_Knight_%282008_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" 
+            "genre": "1972 - Crime, Drama",
+            "img": [
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp14OR-9onjt_UkL9bhWxe6Y58vg57LQKdGIqfvnTbWm4iddrqREuYdkj6&s=10" 
             ],
             "rating": 9.2
         },
 
-        {   
+        {
+            "top": 3,
+            "name": "The Dark Knight",
+            "genre": "2008 - Action, Crime, Drama",
+            "img": [
+                "https://upload.wikimedia.org/wikipedia/en/1/1c/The_Dark_Knight_%282008_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" 
+            ],
+            "rating": 9.0
+        },
+
+        {
             "top": 4,
             "name": "The Godfather Part II",
-            "genre": "1974 - Drama, Mafia",
-            "img": [ 
-                "https://upload.wikimedia.org/wikipedia/en/0/03/Godfather_part_ii.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" 
+            "genre": "1974 - Crime, Drama",
+            "img": [
+                "https://m.media-amazon.com/images/M/MV5BMDIxMzBlZDktZjMxNy00ZGI4LTgxNDEtYWRlNzRjMjJmOGQ1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" 
             ],
             "rating": 9.0
         },
